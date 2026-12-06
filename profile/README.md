@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AeternaQT/.github/main/assets/aeternaqt-banner.svg" alt="AeternaQT — Quantitative Finance &amp; Applied AI Engineering Studio" width="100%" />
+  <img src="https://raw.githubusercontent.com/AeternaQT/.github/main/assets/aeternaqt-banner-dark.svg" alt="AeternaQT — Quantitative Systems • Algorithmic Research" width="100%" />
 </p>
 
 <p align="center">
