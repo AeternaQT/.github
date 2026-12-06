@@ -3,18 +3,27 @@
 </p>
 
 <p align="center">
-  <strong>Independent Fintech R&amp;D Studio</strong> · Quantitative Algorithmic Trading Systems &amp; Deterministic Applied AI
+  <strong>Independent Quantitative Fintech &amp; Applied AI Engineering Studio</strong><br />
+  <sub>Engineering deterministic algorithmic trading infrastructure, institutional risk controls, and reproducible market intelligence.</sub>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-Quant%20%26%20Algo%20Trading-0EA5E9?style=flat-square" alt="Quant and Algo Trading" />
-  <img src="https://img.shields.io/badge/Tech-Deterministic%20AI%20%2F%20ONNX-6366F1?style=flat-square" alt="Deterministic AI" />
-  <img src="https://img.shields.io/badge/Core-Python%20%7C%20Rust%20%7C%20Go%20%7C%20MQL5-10B981?style=flat-square" alt="Tech Stack" />
-  <img src="https://img.shields.io/badge/Mode-Solo--Founder%20Fintech%20R%26D-0F172A?style=flat-square" alt="Solo Founder Fintech" />
+  <a href="https://github.com/kazanaruishere-max/OpenAeterna">
+    <img src="https://img.shields.io/badge/Flagship_OSS-OpenAeterna-0EA5E9?style=flat-square&logo=github" alt="OpenAeterna" />
+  </a>
+  <img src="https://img.shields.io/badge/License-AGPL--3.0-1D4ED8?style=flat-square" alt="AGPL-3.0" />
+  <img src="https://img.shields.io/badge/AI_Production-Deterministic_ONNX-6366F1?style=flat-square" alt="Deterministic ONNX" />
+  <img src="https://img.shields.io/badge/Stack-Python_%7C_Rust_%7C_Go_%7C_MQL5-10B981?style=flat-square" alt="Tech Stack" />
 </p>
 
 <p align="center">
-  <a href="#english">English</a> · <a href="#bahasa-indonesia">Bahasa Indonesia</a> · <a href="https://github.com/AeternaQT/.github/blob/main/DISCLAIMER.md">Disclaimer</a> · <a href="https://github.com/AeternaQT/.github/blob/main/SECURITY.md">Security</a>
+  <a href="#english">English</a> · <a href="#bahasa-indonesia">Bahasa Indonesia</a> · <a href="https://github.com/kazanaruishere-max/OpenAeterna">OpenAeterna Repo</a> · <a href="https://github.com/AeternaQT/.github/blob/main/DISCLAIMER.md">Disclaimer</a> · <a href="https://github.com/AeternaQT/.github/blob/main/SECURITY.md">Security</a>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AeternaQT/.github/main/assets/aeternaqt-pipeline.gif" alt="AeternaQT Deterministic Execution &amp; Risk Pipeline" width="100%" />
 </p>
 
 ---
@@ -23,40 +32,35 @@
 
 ## English
 
-### Vision & Positioning
-**AeternaQT** is a solo-founded **fintech engineering and quantitative research studio** built around one thesis: retail and independent algorithmic finance deserves **institutional-grade engineering rigor**.
+### Executive Summary
+**AeternaQT** is an independent, solo-founded **quantitative fintech &amp; AI engineering studio**. We build **deterministic, audit-ready algorithmic trading infrastructure**—bridging quantitative market research with disciplined systems engineering.
 
-Instead of treating trading software as brittle scripts or hype-driven signal bots, AeternaQT engineers **deterministic, auditable, risk-first systems** that combine quantitative market structure with modern AI workflows.
+Most retail trading software fails because it optimizes for marketing curves rather than production survivability. **AeternaQT** treats market software as mission-critical financial engineering: **fail-closed by default, bounded by hard risk invariants, and verified through staged evidence gates.**
 
-| Pillar | Focus Area | Engineering Standard |
+| Domain | What We Engineer | Why It Matters |
 | :--- | :--- | :--- |
-| **Finance** | Quantitative Research &amp; Algorithmic Systems | Statistical regime detection, cost-aware modeling, strict risk bounds, and verifiable journal evidence |
-| **Technology** | Applied AI &amp; Systems Engineering | Deterministic CPU inference (`ONNX Runtime`) in production paths; AI/LLM tooling strictly isolated to offline R&amp;D and verification |
-| **Governance** | Auditability &amp; Fail-Closed Safety | Gate-driven progression, zero-secret hygiene, and strict separation between simulation and live execution |
+| **Quantitative Finance** | Multi-timeframe regime detection, liquidity &amp; spread state machines, cost-aware backtesting, and strict capital-preservation controls | Eliminates discretionary drift and ensures every setup is bounded by measurable risk |
+| **Applied AI &amp; Systems** | Native CPU inference (`ONNX Runtime`) in production paths, Rust (`PyO3`) compute kernels, Go watchdog supervision, and offline AI-assisted R&amp;D tooling | Combines modern AI research velocity with **100% deterministic, zero-LLM** live decision paths |
+| **Trust &amp; Governance** | Two-key verification, immutable audit trails (`SQLite WAL`), strict separation of simulation vs. live evidence, and zero-secret repository hygiene | Built to be auditable by engineers, partners, and compliance reviewers from day one |
 
 ---
 
-### Flagship Project: **AETERNA**
-Our primary active build is **AETERNA** — a deterministic quantitative research and signal-journal engine engineered for multi-timeframe market analysis and strict capital-preservation control.
+### Active Project: **OpenAeterna**
+> **Repository:** [`kazanaruishere-max/OpenAeterna`](https://github.com/kazanaruishere-max/OpenAeterna) · **License:** `AGPL-3.0-only`
 
-```text
-Market Data & Calendar ──▶ H4 Regime (ONNX CPU) ──▶ H1 Setup & Liquidity ──▶ M15 Risk Gate ──▶ Audit Journal / Execution
-                                                                                   │
-                                                                 Fail-Closed Guards + 5-Layer Exit Logic
-```
+**OpenAeterna** is the public open-source release of our deterministic **XAUUSD quantitative research engine**. It showcases the core architecture behind **AETERNA**:
 
-**Core Design Highlights:**
-- **Zero-LLM Production Path:** All runtime inference, risk gating, and state transitions are 100% deterministic and reproducible on CPU.
-- **Multi-Layer Risk Engineering:** Per-trade risk caps, daily loss circuit breakers, drawdown killswitches, spread/news state machines, and server-side exit invalidation.
-- **Multi-Language Runtime:** Python `3.12+` orchestration &amp; research, Rust (`PyO3`) performance engine, Go watchdog daemon, `SQLite WAL` persistence, and isolated `MQL5` EA experimentation.
-- **Evidence-First Release Gates:** Features advance strictly through offline verification, `SIGNAL_ONLY` live-origin virtual journaling, and independent audit gates—never by backtest hype.
+- **Zero-LLM Production Path:** All market regime classification, signal evaluation, and risk gating run deterministically on CPU (`ONNX Runtime` + rule-based engines).
+- **5-Layer Risk &amp; Exit Architecture:** Fixed per-trade risk caps, daily loss circuit breakers, drawdown killswitches, spread/news blackout state machines, and multi-stage exit invalidation.
+- **Polyglot Reliability:** Python `3.12+` orchestration, Rust (`PyO3`) hot-path computation, Go watchdog daemon, and `SQLite WAL` audit persistence.
+- **Evidence-First Progression:** Capabilities advance strictly through offline verification, `SIGNAL_ONLY` live-origin virtual journaling, and human audit gates—never unverified claims.
 
 ---
 
-### Engineering Principles
-1. **Risk &amp; Correctness Before Alpha** — No model or strategy ships without explicit invalidation, realistic transaction-cost modeling, and fail-closed defaults.
-2. **Deterministic Production, AI-Accelerated R&amp;D** — Production paths stay fast, verifiable, and deterministic; AI compounds research velocity and code quality offline.
-3. **Honest Evidence Taxonomy** — Simulations, replays, and virtual journals are never misrepresented as live track records.
+### Core Engineering Guarantees
+1. **Deterministic &amp; Reproducible** — Identical inputs yield identical state transitions; zero non-deterministic LLM calls in production execution.
+2. **Fail-Closed Safety** — Stale feeds, anomalous spreads, or missing contract specifications automatically halt entry (`NO-ENTRY`).
+3. **Radical Honesty in Evidence** — Offline simulations, historical replays, and virtual journals are strictly labeled and never marketed as live track records.
 
 ---
 
@@ -64,43 +68,39 @@ Market Data & Calendar ──▶ H4 Regime (ONNX CPU) ──▶ H1 Setup & Liqui
 
 ## Bahasa Indonesia
 
-### Visi &amp; Positioning
-**AeternaQT** adalah **studio riset kuantitatif dan rekayasa fintech** yang dibangun oleh solo-developer dengan satu tesis utama: sistem keuangan algoritmik independen harus dibangun dengan **standar rekayasa setara institusi**.
+### Ringkasan Eksekutif
+**AeternaQT** adalah **studio rekayasa fintech kuantitatif dan AI terapan** yang dibangun secara independen (*solo-founded*). Kami merancang **infrastruktur trading algoritmik yang deterministik dan siap diaudit**—menjembatani riset pasar kuantitatif dengan standar *systems engineering* yang ketat.
 
-Alih-alih membangun skrip trading yang rapuh atau bot sinyal penuh klaim, AeternaQT merancang **sistem deterministik yang dapat diaudit dan mengutamakan manajemen risiko**, memadukan riset pasar kuantitatif dengan rekayasa AI modern.
+Sebagian besar perangkat lunak trading ritel gagal karena mengejar grafik simulasi yang rapuh, bukan ketahanan sistem di dunia nyata. **AeternaQT** memperlakukan sistem pasar sebagai rekayasa keuangan kritis: ***fail-closed* secara default, dibatasi *risk invariants* yang keras, dan divalidasi lewat gerbang bukti bertahap.**
 
-| Pilar | Fokus Utama | Standar Rekayasa |
+| Pilar | Yang Kami Bangun | Nilai Tambah |
 | :--- | :--- | :--- |
-| **Finance** | Riset Kuantitatif &amp; Sistem Algo Trading | Deteksi rezim berbasis statistik, pemodelan biaya transaksi realistis, batas risiko ketat, dan bukti jurnal yang terverifikasi |
-| **Technology** | AI Terapan &amp; Systems Engineering | Inferensi CPU deterministik (`ONNX Runtime`) di jalur produksi; tooling AI/LLM dipisahkan ketat hanya untuk riset &amp; verifikasi offline |
-| **Governance** | Auditabilitas &amp; Keamanan *Fail-Closed* | Progres berbasis gerbang verifikasi (*gate*), kebersihan *zero-secrets*, dan pemisahan tegas antara simulasi dan eksekusi nyata |
+| **Finance Kuantitatif** | Deteksi rezim multi-timeframe, *state machine* likuiditas &amp; spread, backtest sadar-biaya, dan kontrol proteksi modal yang ketat | Menghilangkan bias emosional dan memastikan setiap setup terikat batas risiko terukur |
+| **AI Terapan &amp; Sistem** | Inferensi CPU native (`ONNX Runtime`) di jalur produksi, kernel komputasi Rust (`PyO3`), *watchdog* Go, dan tooling riset AI offline | Memadukan kecepatan riset AI modern dengan jalur keputusan produksi **100% deterministik tanpa LLM** |
+| **Tata Kelola &amp; Kepercayaan** | Verifikasi dua-kunci (*two-key review*), jejak audit `SQLite WAL`, pemisahan tegas bukti simulasi vs. *live*, dan kebersihan *zero-secrets* | Dirancang agar dapat diaudit oleh engineer, mitra, maupun peninjau kepatuhan sejak hari pertama |
 
 ---
 
-### Proyek Utama Saat Ini: **AETERNA**
-Proyek yang sedang digarap secara aktif saat ini adalah **AETERNA** — mesin riset kuantitatif dan *signal-journal* deterministik untuk analisis pasar multi-timeframe dengan kontrol proteksi modal yang ketat.
+### Proyek Aktif Saat Ini: **OpenAeterna**
+> **Repositori:** [`kazanaruishere-max/OpenAeterna`](https://github.com/kazanaruishere-max/OpenAeterna) · **Lisensi:** `AGPL-3.0-only`
 
-```text
-Data Pasar &amp; Kalender ──▶ Rezim H4 (ONNX CPU) ──▶ Setup &amp; Likuiditas H1 ──▶ Risk Gate M15 ──▶ Jurnal Audit / Eksekusi
-                                                                                   │
-                                                                 Pengaman Fail-Closed + Exit Logic 5 Lapis
-```
+**OpenAeterna** adalah rilis publik *open-source* dari mesin riset kuantitatif **XAUUSD** deterministik kami, yang merepresentasikan arsitektur inti **AETERNA**:
 
-**Keunggulan Arsitektur Inti:**
-- **Jalur Produksi Nol-LLM:** Seluruh inferensi runtime, gerbang risiko, dan transisi state bersifat 100% deterministik dan dapat direproduksi di CPU.
-- **Rekayasa Risiko Berlapis:** Pembatasan risiko per transaksi, *daily loss circuit breaker*, *drawdown killswitch*, *state machine* spread/berita, serta invalidasi keluar berlapis.
-- **Arsitektur Multi-Bahasa:** Orkestrasi Python `3.12+`, engine performa Rust (`PyO3`), *watchdog daemon* Go, persistensi `SQLite WAL`, dan jalur eksperimen `MQL5` EA yang terisolasi.
-- **Disiplin Gerbang Bukti:** Setiap kapabilitas naik tahap secara ketat melalui verifikasi offline, *virtual journaling* berbasis data pasar real-time (`SIGNAL_ONLY`), dan audit independen—bukan sekadar klaim backtest.
+- **Jalur Produksi Nol-LLM:** Seluruh klasifikasi rezim pasar, evaluasi sinyal, dan gerbang risiko berjalan deterministik di CPU (`ONNX Runtime` + algoritma berbasis aturan).
+- **Arsitektur Risiko &amp; Exit 5 Lapis:** Pembatasan risiko per transaksi, *daily loss circuit breaker*, *drawdown killswitch*, *state machine* berita/spread, serta invalidasi keluar berlapis.
+- **Keandalan Multi-Bahasa:** Orkestrasi Python `3.12+`, komputasi performa tinggi Rust (`PyO3`), *watchdog daemon* Go, dan persistensi audit `SQLite WAL`.
+- **Progres Berbasis Bukti:** Setiap fitur hanya naik tahap melalui verifikasi offline, *virtual journaling* berbasis pasar real-time (`SIGNAL_ONLY`), dan audit manusia—bukan klaim sepihak.
 
 ---
 
-### Prinsip Rekayasa
-1. **Risiko &amp; Kebenaran Sebelum Imbal Hasil** — Tidak ada strategi atau model yang layak jalan tanpa aturan invalidasi yang jelas, simulasi biaya realistis, dan perilaku *fail-closed*.
-2. **Produksi Deterministik, R&amp;D Berbasis AI** — Jalur produksi harus cepat, deterministik, dan mudah diaudit; AI dimanfaatkan untuk mempercepat riset dan kualitas rekayasa secara offline.
-3. **Kejujuran Taksonomi Bukti** — Simulasi, *replay*, maupun jurnal virtual tidak pernah dipasarkan sebagai rekam jejak *live*.
+### Jaminan Rekayasa Inti
+1. **Deterministik &amp; Reprodusibel** — Input yang sama menghasilkan transisi state yang identik; nol pemanggilan LLM non-deterministik di jalur produksi.
+2. **Keamanan *Fail-Closed*** — Data usang, lonjakan spread ekstrem, atau spesifikasi kontrak yang belum terverifikasi otomatis menghentikan entry (`NO-ENTRY`).
+3. **Kejujuran Taksonomi Bukti** — Simulasi offline, *replay* historis, maupun jurnal virtual selalu diberi label jelas dan tidak pernah diklaim sebagai rekam jejak *live*.
 
 ---
 
 <p align="center">
-  <sub>© AeternaQT · Built for quantitative research &amp; engineering excellence. Read our <a href="https://github.com/AeternaQT/.github/blob/main/DISCLAIMER.md">Disclaimer</a>, <a href="https://github.com/AeternaQT/.github/blob/main/SECURITY.md">Security Policy</a>, and <a href="https://github.com/AeternaQT/.github/blob/main/CONTRIBUTING.md">Contributing Guide</a>.</sub>
+  <img src="https://raw.githubusercontent.com/AeternaQT/.github/main/assets/aeternaqt-icon.svg" width="28" alt="AeternaQT" /><br />
+  <sub><strong>AeternaQT</strong> · Quantitative Systems &amp; Applied AI Studio · <a href="https://github.com/AeternaQT/.github/blob/main/DISCLAIMER.md">Disclaimer</a> · <a href="https://github.com/AeternaQT/.github/blob/main/SECURITY.md">Security</a> · <a href="https://github.com/AeternaQT/.github/blob/main/CONTRIBUTING.md">Contributing</a></sub>
 </p>
